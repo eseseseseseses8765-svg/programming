@@ -1,0 +1,37 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container-fluid{
+    text-align: center;
+    color: black;
+    background-color:greenyellow;
+    width: 100%;
+}
+.carousel-item img{
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+.card{
+    background-color: greenyellow;
+}
+.card:hover{
+    transition-delay: ease ;
+    background-color:yellowgreen;
+    
+}
+.carousel{
+    margin-bottom: 60px;
+}
+
+
+
+
+
+
+
+
+
+
